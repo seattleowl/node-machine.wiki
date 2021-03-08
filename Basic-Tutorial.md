@@ -43,9 +43,11 @@ and add a **Alert** node (Under the Output sub-menu)
 ![Screen Shot 2021-03-08 at 11 09 19 AM](https://user-images.githubusercontent.com/32573897/110369119-c8125f00-7ffe-11eb-8914-bac4885f3903.png)
 ![Screen Shot 2021-03-08 at 11 09 27 AM](https://user-images.githubusercontent.com/32573897/110369105-c21c7e00-7ffe-11eb-9842-2571a81b08c7.png)
 
-Now, to finish it, connect the right yellow **pin** to the green pin.
+Now, to finish it, connect the right yellow **pin** to the green pin. The different colors represent different types of data. Yellow represents numbers. Green represents **strings**, or text.
 
 ![Screen Shot 2021-03-08 at 11 11 31 AM](https://user-images.githubusercontent.com/32573897/110369289-0b6ccd80-7fff-11eb-8fa8-f201aeb41b59.png)
+
+You might notice that the wire is gray. Gray wires appear when you connect two different types. The program will automatically convert the number into a string, and this is perfectly fine.
 
 If you right click on the Alert node and press Run, it should show a pop-up with the sum of the two numbers.
 
