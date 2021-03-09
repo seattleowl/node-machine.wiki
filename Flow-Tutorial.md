@@ -33,7 +33,7 @@ Now, we can start to make a quiz/poll. To start, add a get input node (under str
 
 ![Screen Shot 2021-03-08 at 4 03 42 PM](https://user-images.githubusercontent.com/32573897/110398044-dcb71d00-8027-11eb-8a23-6ad07a7958b5.png)
 
-This node takes a prompt (the question to ask) and return the user's input. Connect a new String to the prompt value run the On Start node. You should see something like so:
+This node takes a prompt (the question to ask) and returns the user's input. Connect a new String to the prompt value run the On Start node. You should see something like so:
 
 ![Screen Shot 2021-03-08 at 4 08 03 PM](https://user-images.githubusercontent.com/32573897/110398318-78e12400-8028-11eb-8b0f-15c3ce2fdf65.png)
 
@@ -41,7 +41,7 @@ Let's say we want to know if the person like owls. We can put our question into 
 
 ![Screen Shot 2021-03-08 at 4 12 47 PM](https://user-images.githubusercontent.com/32573897/110398665-218f8380-8029-11eb-9f22-ab3413cb8b33.png)
 
-Next, add a **Equals** node (under boolean.) This will check if two values are equal to each other, and return a **boolean** (red) or a true or false value. It will look like so:
+Next, add a **Equals** node (under boolean.) This will check if two values are equal to each other, and return a **boolean**, which is a true or false value. Boolean values are represented by red pins. It will look like so:
 
 ![Screen Shot 2021-03-08 at 4 16 04 PM](https://user-images.githubusercontent.com/32573897/110398858-96fb5400-8029-11eb-9ec4-39d0816369dd.png)
 
@@ -56,7 +56,7 @@ Then, connect the two boolean pins between Equals and If. After that, we will ne
 
 You might of noticed that the If node has **two** flow outputs, "Then" and "Else". The If node's purpose is to split one flow wire into two, based on a boolean value. If the boolean is true, the Then flow wire will be triggered. Otherwise, the Else flow wire will be triggered.
 
-Finally, connect the If nodes two flow outputs to the separate Alert flow inputs. Now, all we need to do is connect the Text inputs of the Alert nodes to separate String nodes.
+Finally, connect the If node's two flow outputs to the separate Alert flow inputs. Now, all we need to do is connect the Text inputs of the Alert nodes to separate String nodes.
 
 The final Machine looks like this:
 
