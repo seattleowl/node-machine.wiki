@@ -52,3 +52,5 @@ You might notice that the wire is gray. Gray wires appear when you connect two d
 If you right click on the Alert node and press Run, it should show a pop-up with the sum of the two numbers.
 
 ![Screen Shot 2021-03-08 at 11 12 19 AM](https://user-images.githubusercontent.com/32573897/110369360-28090580-7fff-11eb-8e1b-d4b6b85957d4.png)
+
+[[Next|flow-tutorial]]
