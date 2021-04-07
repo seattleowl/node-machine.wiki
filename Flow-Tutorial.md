@@ -33,7 +33,7 @@ Now, we can start to make a quiz/poll. To start, add a get input node (under str
 
 ![Screen Shot 2021-03-08 at 4 03 42 PM](https://user-images.githubusercontent.com/32573897/110398044-dcb71d00-8027-11eb-8a23-6ad07a7958b5.png)
 
-This node takes a prompt (the question to ask) and returns the user's input. Connect a new String to the prompt value run the On Start node. You should see something like so:
+This node takes a prompt (the question to ask) and returns the user's input. Connect a new String to the prompt value, then run the On Start node. You should see something like so:
 
 ![Screen Shot 2021-03-08 at 4 08 03 PM](https://user-images.githubusercontent.com/32573897/110398318-78e12400-8028-11eb-8b0f-15c3ce2fdf65.png)
 
